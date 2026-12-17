@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Personal financial data - NEVER commit
+Finance_Vault/
+*.pdf
+*.csv
+*.xlsx
+*.xls
+*.tsv
+
+# Secrets & local env
+.env
+*.json.secret
+credentials.json
+token.json
+
+# Python / cache / logs
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
